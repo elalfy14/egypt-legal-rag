@@ -1,4 +1,4 @@
-# Egyptian Legal Advisor (starter RAG)
+# Egyptian Legal Advisor — Arabic Legal RAG with Article-Level Citations
 
 An agentic-ready retrieval system for Egyptian legislation. It reads public
 Egyptian legal corpora, cuts every document into **articles** (the unit a
