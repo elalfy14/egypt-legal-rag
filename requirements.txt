@@ -1,0 +1,14 @@
+# Core pipeline (fast install, enough for the demo)
+numpy>=1.24
+pandas>=2.0
+pyarrow>=15.0
+rank-bm25>=0.2.2
+requests>=2.31
+
+# Real semantic retrieval. Heavy (pulls torch); the demo runs without it by
+# falling back to feature hashing. Install it for production indexes.
+sentence-transformers>=2.7
+
+# Downloading from the Hugging Face Hub (optional if you fetch parquet by hand)
+datasets>=2.19
+huggingface_hub>=0.23
